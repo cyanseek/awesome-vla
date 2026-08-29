@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "slug": "awesome-vla",
+    "title": "Awesome VLA",
+    "title_zh": "Awesome VLA：视觉-语言-动作精选指南",
+    "description": "A decision-first, bilingual guide to vision-language-action models, datasets, benchmarks, and open tooling.",
+    "description_zh": "面向视觉-语言-动作模型、数据集、基准与开放工具的决策优先双语指南。",
+    "updated": "2026-08-30"
+  },
+  "tracks": [
+    {
+      "id": "foundations",
+      "label_en": "Foundation models",
+      "label_zh": "基础与通用模型",
+      "description_en": "Milestones that define or scale the VLA paradigm.",
+      "description_zh": "定义或扩展 VLA 范式的关键工作。"
+    },
+    {
+      "id": "architectures",
+      "label_en": "Architectures and actions",
+      "label_zh": "架构与动作表示",
+      "description_en": "Policy designs, action representations, and predictive components.",
+      "description_zh": "策略架构、动作表示与预测组件。"
+    },
+    {
+      "id": "data",
+      "label_en": "Data",
+      "label_zh": "数据",
+      "description_en": "Robot datasets and cross-embodiment collections used to train policies.",
+      "description_zh": "用于训练策略的机器人数据集与跨本体数据集合。"
+    },
+    {
+      "id": "evaluation",
+      "label_en": "Evaluation",
+      "label_zh": "评测",
+      "description_en": "Benchmarks and environments for measuring policy behavior.",
+      "description_zh": "用于衡量策略行为的基准与环境。"
+    },
+    {
+      "id": "tooling",
+      "label_en": "Build tools",
+      "label_zh": "开发工具",
+      "description_en": "Open libraries that shorten the path from data to a runnable policy.",
+      "description_zh": "缩短从数据到可运行策略路径的开放工具。"
+    },
+    {
+      "id": "safety-efficiency",
+      "label_en": "Safety and efficiency",
+      "label_zh": "安全与效率",
+      "description_en": "Work on faster adaptation, safer behavior, and runtime correction.",
+      "description_zh": "围绕快速适配、安全行为与运行时纠错的工作。"
+    }
+  ],
+  "items": [
+    {
+      "id": "rt-1",
+      "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+      "year": 2022,
+      "kind": "model",
+      "track": "foundations",
+      "level": "start",
+      "summary_en": "A useful starting point for understanding large-scale tokenized robot policies before VLA terminology stabilized.",
+      "summary_zh": "理解大规模离散动作机器人策略的合适起点，也能看到 VLA 术语定型前的技术脉络。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2212.06817"},
+        {"label": "project", "url": "https://robotics-transformer1.github.io/"}
+      ]
+    },
+    {
+      "id": "palm-e",
+      "title": "PaLM-E: An Embodied Multimodal Language Model",
+      "year": 2023,
+      "kind": "model",
+      "track": "foundations",
+      "level": "start",
+      "summary_en": "Connects embodied sensor inputs with a large language model and clarifies the bridge from VLMs to robot decision making.",
+      "summary_zh": "把具身传感输入接入大语言模型，清楚展示了从 VLM 到机器人决策的桥梁。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2303.03378"},
+        {"label": "project", "url": "https://palm-e.github.io/"}
+      ]
+    },
+    {
+      "id": "rt-2",
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "year": 2023,
+      "kind": "model",
+      "track": "foundations",
+      "level": "start",
+      "summary_en": "The naming landmark for VLA models and a direct demonstration of casting robot actions as model tokens.",
+      "summary_zh": "VLA 命名的标志性工作，并直接展示了如何把机器人动作表示为模型 token。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2307.15818"},
+        {"label": "project", "url": "https://robotics-transformer2.github.io/"}
+      ]
+    },
+    {
+      "id": "octo",
+      "title": "Octo: An Open-Source Generalist Robot Policy",
+      "year": 2024,
+      "kind": "model",
+      "track": "foundations",
+      "level": "build",
+      "summary_en": "An open generalist policy designed for adaptation across robot setups, with code and model-oriented documentation.",
+      "summary_zh": "面向不同机器人配置适配的开放通用策略，并提供代码和模型使用文档。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2405.12213"},
+        {"label": "project", "url": "https://octo-models.github.io/"},
+        {"label": "code", "url": "https://github.com/octo-models/octo"}
+      ]
+    },
+    {
+      "id": "openvla",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "year": 2024,
+      "kind": "model",
+      "track": "foundations",
+      "level": "build",
+      "summary_en": "A widely used open VLA checkpoint and codebase for studying adaptation, evaluation, and deployment tradeoffs.",
+      "summary_zh": "常用的开放 VLA 权重与代码库，适合研究适配、评测和部署之间的权衡。",
+      "artifacts": ["paper", "project", "public-code", "weights"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2406.09246"},
+        {"label": "project", "url": "https://openvla.github.io/"},
+        {"label": "code", "url": "https://github.com/openvla/openvla"},
+        {"label": "weights", "url": "https://huggingface.co/openvla/openvla-7b"}
+      ]
+    },
+    {
+      "id": "pi0",
+      "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+      "year": 2024,
+      "kind": "model",
+      "track": "foundations",
+      "level": "deepen",
+      "summary_en": "Pairs a pretrained vision-language backbone with flow-based action generation for high-frequency continuous control.",
+      "summary_zh": "把预训练视觉语言骨干与基于流的动作生成结合，用于高频连续控制。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2410.24164"},
+        {"label": "project", "url": "https://www.physicalintelligence.company/blog/pi0"},
+        {"label": "code", "url": "https://github.com/Physical-Intelligence/openpi"}
+      ]
+    },
+    {
+      "id": "groot-n1",
+      "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+      "year": 2025,
+      "kind": "model",
+      "track": "foundations",
+      "level": "build",
+      "summary_en": "Extends the generalist VLA discussion to humanoid embodiments with an openly documented training and deployment stack.",
+      "summary_zh": "把通用 VLA 扩展到人形机器人本体，并公开了训练与部署工具链。",
+      "artifacts": ["paper", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2503.14734"},
+        {"label": "code", "url": "https://github.com/NVIDIA/Isaac-GR00T"}
+      ]
+    },
+    {
+      "id": "gemini-robotics",
+      "title": "Gemini Robotics: Bringing AI into the Physical World",
+      "year": 2025,
+      "kind": "report",
+      "track": "foundations",
+      "level": "deepen",
+      "summary_en": "A primary-source system report for examining embodied reasoning, generalization, and interactive control claims.",
+      "summary_zh": "用于审视具身推理、泛化和交互控制主张的一手系统报告。",
+      "artifacts": ["report", "project"],
+      "links": [
+        {"label": "report", "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/gemini_robotics_report.pdf"},
+        {"label": "project", "url": "https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/"}
+      ]
+    },
+    {
+      "id": "pi05",
+      "title": "π0.5: A Vision-Language-Action Model with Open-World Generalization",
+      "year": 2025,
+      "kind": "model",
+      "track": "foundations",
+      "level": "deepen",
+      "summary_en": "Focuses the VLA scaling question on generalization to new homes, objects, and longer tasks.",
+      "summary_zh": "把 VLA 扩展问题聚焦到新家庭、新物体与更长任务上的开放世界泛化。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2504.16054"},
+        {"label": "project", "url": "https://www.pi.website/blog/pi05"},
+        {"label": "code", "url": "https://github.com/Physical-Intelligence/openpi"}
+      ]
+    },
+    {
+      "id": "diffusion-policy",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "year": 2023,
+      "kind": "method",
+      "track": "architectures",
+      "level": "start",
+      "summary_en": "A core reference for understanding diffusion-based continuous action generation used by many later robot policies.",
+      "summary_zh": "理解扩散式连续动作生成的核心参考，后续许多机器人策略都沿用了这一方向。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2303.04137"},
+        {"label": "project", "url": "https://diffusion-policy.cs.columbia.edu/"},
+        {"label": "code", "url": "https://github.com/real-stanford/diffusion_policy"}
+      ]
+    },
+    {
+      "id": "act",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+      "year": 2023,
+      "kind": "method",
+      "track": "architectures",
+      "level": "build",
+      "summary_en": "Introduces action chunking with a practical bimanual system, making temporal aggregation concrete.",
+      "summary_zh": "通过可实践的双臂系统引入动作分块，让时间聚合这一设计变得具体。",
+      "artifacts": ["paper", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2304.13705"},
+        {"label": "code", "url": "https://github.com/tonyzhaozh/aloha"}
+      ]
+    },
+    {
+      "id": "fast-tokenizer",
+      "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "year": 2025,
+      "kind": "method",
+      "track": "architectures",
+      "level": "deepen",
+      "summary_en": "Isolates action tokenization as a design variable and studies a compact representation for continuous robot trajectories.",
+      "summary_zh": "把动作 token 化单独作为设计变量，并研究连续机器人轨迹的紧凑表示。",
+      "artifacts": ["paper", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2501.09747"},
+        {"label": "code", "url": "https://github.com/Physical-Intelligence/openpi"}
+      ]
+    },
+    {
+      "id": "vjepa2",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "year": 2025,
+      "kind": "model",
+      "track": "architectures",
+      "level": "deepen",
+      "summary_en": "A predictive representation model with a robot-planning evaluation that links video world models and action selection.",
+      "summary_zh": "带有机器人规划评测的预测表征模型，连接了视频世界模型与动作选择。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2506.09985"},
+        {"label": "project", "url": "https://ai.meta.com/vjepa/"},
+        {"label": "code", "url": "https://github.com/facebookresearch/vjepa2"}
+      ]
+    },
+    {
+      "id": "open-x-embodiment",
+      "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+      "year": 2023,
+      "kind": "dataset",
+      "track": "data",
+      "level": "start",
+      "summary_en": "The central cross-embodiment dataset effort behind many generalist-policy scaling studies.",
+      "summary_zh": "许多通用策略规模化研究背后的核心跨本体数据工程。",
+      "artifacts": ["paper", "dataset", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2310.08864"},
+        {"label": "data", "url": "https://robotics-transformer-x.github.io/"},
+        {"label": "code", "url": "https://github.com/google-deepmind/open_x_embodiment"}
+      ]
+    },
+    {
+      "id": "droid",
+      "title": "DROID: A Large-Scale In-the-Wild Robot Manipulation Dataset",
+      "year": 2024,
+      "kind": "dataset",
+      "track": "data",
+      "level": "build",
+      "summary_en": "A multi-site manipulation dataset useful for studying data diversity, collection protocols, and policy transfer.",
+      "summary_zh": "多站点操作数据集，适合研究数据多样性、采集协议与策略迁移。",
+      "artifacts": ["paper", "project", "dataset", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2403.12945"},
+        {"label": "project", "url": "https://droid-dataset.github.io/"},
+        {"label": "data", "url": "https://droid-dataset.github.io/droid/the-droid-dataset"},
+        {"label": "code", "url": "https://github.com/droid-dataset/droid"}
+      ]
+    },
+    {
+      "id": "bridge-v2",
+      "title": "BridgeData V2: A Dataset for Robot Learning at Scale",
+      "year": 2023,
+      "kind": "dataset",
+      "track": "data",
+      "level": "build",
+      "summary_en": "A broad manipulation dataset with reusable collection and conversion resources for data-centric baselines.",
+      "summary_zh": "覆盖较广的操作数据集，并提供可复用的采集与转换资源，适合数据中心基线。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2308.12952"},
+        {"label": "project", "url": "https://rail-berkeley.github.io/bridgedata/"},
+        {"label": "code", "url": "https://github.com/rail-berkeley/bridge_data_v2"}
+      ]
+    },
+    {
+      "id": "libero",
+      "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+      "year": 2023,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "start",
+      "summary_en": "A widely used suite for measuring transfer and continual learning across manipulation task families.",
+      "summary_zh": "常用的操作任务套件，用于衡量跨任务族迁移与持续学习。",
+      "artifacts": ["paper", "benchmark", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2306.03310"},
+        {"label": "code", "url": "https://github.com/Lifelong-Robot-Learning/LIBERO"}
+      ]
+    },
+    {
+      "id": "simpler-env",
+      "title": "SIMPLER: Simulated Manipulation Policy Evaluation for Real Robot Setups",
+      "year": 2024,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "A simulation-based evaluation framework designed to compare policy behavior against real-robot trends.",
+      "summary_zh": "基于仿真的评测框架，旨在比较策略表现与真实机器人趋势的一致性。",
+      "artifacts": ["paper", "project", "benchmark", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2405.05941"},
+        {"label": "project", "url": "https://simpler-env.github.io/"},
+        {"label": "code", "url": "https://github.com/simpler-env/SimplerEnv"}
+      ]
+    },
+    {
+      "id": "robocasa",
+      "title": "RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots",
+      "year": 2024,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "A household simulation suite with diverse scenes and tasks for data generation and generalist-policy evaluation.",
+      "summary_zh": "包含多样场景和任务的家庭仿真套件，可用于数据生成与通用策略评测。",
+      "artifacts": ["paper", "project", "benchmark", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2406.02523"},
+        {"label": "project", "url": "https://robocasa.ai/"},
+        {"label": "code", "url": "https://github.com/robocasa/robocasa"}
+      ]
+    },
+    {
+      "id": "calvin",
+      "title": "CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation",
+      "year": 2021,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "start",
+      "summary_en": "A standard long-horizon, language-conditioned manipulation benchmark with compositional task sequences.",
+      "summary_zh": "标准的长时程语言条件操作基准，包含组合式任务序列。",
+      "artifacts": ["paper", "benchmark", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2112.03227"},
+        {"label": "code", "url": "https://github.com/mees/calvin"}
+      ]
+    },
+    {
+      "id": "maniskill",
+      "title": "ManiSkill",
+      "year": 2021,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "A maintained simulation framework and benchmark family for reproducible manipulation experiments.",
+      "summary_zh": "持续维护的操作仿真框架与基准家族，适合可复现的操作实验。",
+      "artifacts": ["paper", "project", "benchmark", "public-code", "docs"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2107.14483"},
+        {"label": "project", "url": "https://maniskill.ai/"},
+        {"label": "code", "url": "https://github.com/haosulab/ManiSkill"},
+        {"label": "docs", "url": "https://maniskill.readthedocs.io/"}
+      ]
+    },
+    {
+      "id": "lerobot",
+      "title": "LeRobot",
+      "year": 2024,
+      "kind": "tool",
+      "track": "tooling",
+      "level": "build",
+      "summary_en": "An open library, dataset hub, and hardware-oriented workflow for training and evaluating robot policies.",
+      "summary_zh": "面向机器人策略训练与评测的开放库、数据平台和硬件工作流。",
+      "artifacts": ["public-code", "dataset", "docs"],
+      "links": [
+        {"label": "code", "url": "https://github.com/huggingface/lerobot"},
+        {"label": "data", "url": "https://huggingface.co/lerobot"},
+        {"label": "docs", "url": "https://huggingface.co/docs/lerobot/"}
+      ]
+    },
+    {
+      "id": "robomimic",
+      "title": "robomimic",
+      "year": 2021,
+      "kind": "tool",
+      "track": "tooling",
+      "level": "build",
+      "summary_en": "A stable imitation-learning framework for building controlled baselines before scaling to larger VLA systems.",
+      "summary_zh": "稳定的模仿学习框架，适合在扩展到大型 VLA 系统前建立受控基线。",
+      "artifacts": ["paper", "public-code", "docs"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2108.03298"},
+        {"label": "code", "url": "https://github.com/ARISE-Initiative/robomimic"},
+        {"label": "docs", "url": "https://robomimic.github.io/"}
+      ]
+    },
+    {
+      "id": "openvla-oft",
+      "title": "OpenVLA-OFT: Fine-Tuning Vision-Language-Action Models for Speed and Success",
+      "year": 2025,
+      "kind": "method",
+      "track": "safety-efficiency",
+      "level": "build",
+      "summary_en": "A practical OpenVLA adaptation recipe that foregrounds inference speed and task success together.",
+      "summary_zh": "实用的 OpenVLA 适配方案，同时把推理速度与任务成功表现纳入设计。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2502.19645"},
+        {"label": "project", "url": "https://openvla-oft.github.io/"},
+        {"label": "code", "url": "https://github.com/moojink/openvla-oft"}
+      ]
+    },
+    {
+      "id": "safevla",
+      "title": "SafeVLA: Safety Alignment of Vision-Language-Action Models via Safe Reinforcement Learning",
+      "year": 2025,
+      "kind": "method",
+      "track": "safety-efficiency",
+      "level": "deepen",
+      "summary_en": "Makes safety constraints an explicit VLA post-training objective and supplies a concrete evaluation target.",
+      "summary_zh": "把安全约束显式纳入 VLA 后训练目标，并给出可具体讨论的评测对象。",
+      "artifacts": ["paper", "project"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2503.03480"},
+        {"label": "project", "url": "https://sites.google.com/view/pku-safevla"}
+      ]
+    },
+    {
+      "id": "vla-corrector",
+      "title": "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon",
+      "year": 2026,
+      "kind": "method",
+      "track": "safety-efficiency",
+      "level": "deepen",
+      "summary_en": "Studies inference-time failure detection and correction without replacing the underlying VLA policy.",
+      "summary_zh": "研究无需替换底层 VLA 策略的推理时失败检测与纠错。",
+      "artifacts": ["paper", "project", "public-code"],
+      "links": [
+        {"label": "paper", "url": "https://arxiv.org/abs/2607.01804"},
+        {"label": "project", "url": "https://zju-omniai.github.io/vla-corrector/"},
+        {"label": "code", "url": "https://github.com/ZJU-OmniAI/vla-corrector"}
+      ]
+    }
+  ]
+}

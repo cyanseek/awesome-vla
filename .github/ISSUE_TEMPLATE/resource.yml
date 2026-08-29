@@ -1,0 +1,48 @@
+name: Propose a resource
+description: Suggest one high-signal VLA resource for the curated catalog.
+title: "[Resource]: "
+labels: [curation]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource title
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Resource type
+      options: [Model, Method, Dataset, Benchmark, Tool, Paper, Report]
+    validations:
+      required: true
+  - type: input
+    id: primary
+    attributes:
+      label: Primary or official URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Why does it belong?
+      description: Explain the concrete reader decision this resource improves.
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Public artifacts
+      description: Link code, weights, data, benchmark assets, or docs. Do not infer availability.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I checked that this resource is not already listed.
+          required: true
+        - label: I used primary or official links where available.
+          required: true
+        - label: I am not claiming that this project reproduced or endorsed the resource.
+          required: true
