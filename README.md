@@ -7,7 +7,7 @@
 
 **A decision-first, bilingual guide to vision-language-action models, datasets, benchmarks, and open tooling.** It helps you choose what to read, reproduce, or build—not just scroll through another paper timeline.
 
-[中文](README.zh-CN.md) · [Search the catalog](https://cyanseek.github.io/awesome-vla/) · [Browse all 26 entries](CATALOG.md) · [Use the JSON data](data/catalog.json)
+[中文](README.zh-CN.md) · [Search the catalog](https://cyanseek.github.io/awesome-vla/) · [Browse all 37 entries](CATALOG.md) · [Use the JSON data](data/catalog.json)
 
 ## Why this guide
 
@@ -32,6 +32,17 @@ Artifact labels are availability metadata—not reproduction claims or endorseme
 | Study failure and constraints | [SafeVLA](https://arxiv.org/abs/2503.03480) | OpenVLA-OFT → VLA-Corrector |
 
 New to robot learning? Read the rows in that order and keep training claims, simulator results, and real-robot results separate.
+
+## Continue with current research
+
+| Question | Reading route |
+|---|---|
+| How do I choose an open baseline? | [SmolVLA](https://arxiv.org/abs/2506.01844) for a compact policy; [LingBot-VLA 2.0](https://arxiv.org/abs/2607.06403) for cross-embodiment adaptation. |
+| Does a strong benchmark score survive changed conditions? | [RoboTwin 2.0](https://arxiv.org/abs/2506.18088) → [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus) → [MINERVA](https://arxiv.org/abs/2609.03715). |
+| How do policies learn beyond demonstrations? | [π*0.6 / RECAP](https://arxiv.org/abs/2511.14759) → [human-to-robot transfer](https://arxiv.org/abs/2512.22414) → [π0.7](https://www.pi.website/blog/pi07). |
+| What is changing in action-chunk design? | [FAST](https://arxiv.org/abs/2501.09747) → [TFGCA](https://arxiv.org/abs/2609.09925); compare timing, action horizon, and perturbation settings. |
+
+MINERVA and TFGCA are September 2026 preprints. Their inclusion supplies reading leads, not independently reproduced results. π0.7 is linked as a technical report without a code or weights label.
 
 ## Explore the catalog
 
@@ -76,7 +87,7 @@ Included resources must directly help someone understand, train, adapt, evaluate
 | `Build` | Has public artifacts that support hands-on inspection or implementation. |
 | `code`, `weights`, `data`, `benchmark`, `docs` | A public locator exists for that artifact. Availability does not establish correctness, reproducibility, or license compatibility. |
 
-The catalog was last reviewed on **2026-08-30**. A reachable link proves only that a resource can be located; it does not verify a paper's claims.
+The catalog was last reviewed on **2026-09-12**. A reachable link proves only that a resource can be located; it does not verify a paper's claims.
 
 ## Contributing
 

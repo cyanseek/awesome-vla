@@ -6,7 +6,7 @@
     "title_zh": "Awesome VLA：视觉-语言-动作精选指南",
     "description": "A decision-first, bilingual guide to vision-language-action models, datasets, benchmarks, and open tooling.",
     "description_zh": "面向视觉-语言-动作模型、数据集、基准与开放工具的决策优先双语指南。",
-    "updated": "2026-08-30"
+    "updated": "2026-09-12"
   },
   "tracks": [
     {
@@ -321,18 +321,32 @@
     },
     {
       "id": "simpler-env",
-      "title": "SIMPLER: Simulated Manipulation Policy Evaluation for Real Robot Setups",
+      "title": "SIMPLER: Evaluating Real-World Robot Manipulation Policies in Simulation",
       "year": 2024,
       "kind": "benchmark",
       "track": "evaluation",
       "level": "build",
       "summary_en": "A simulation-based evaluation framework designed to compare policy behavior against real-robot trends.",
       "summary_zh": "基于仿真的评测框架，旨在比较策略表现与真实机器人趋势的一致性。",
-      "artifacts": ["paper", "project", "benchmark", "public-code"],
+      "artifacts": [
+        "paper",
+        "project",
+        "benchmark",
+        "public-code"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/2405.05941"},
-        {"label": "project", "url": "https://simpler-env.github.io/"},
-        {"label": "code", "url": "https://github.com/simpler-env/SimplerEnv"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2405.05941"
+        },
+        {
+          "label": "project",
+          "url": "https://simpler-env.github.io/"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/simpler-env/SimplerEnv"
+        }
       ]
     },
     {
@@ -353,17 +367,27 @@
     },
     {
       "id": "calvin",
-      "title": "CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation",
+      "title": "CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks",
       "year": 2021,
       "kind": "benchmark",
       "track": "evaluation",
       "level": "start",
       "summary_en": "A standard long-horizon, language-conditioned manipulation benchmark with compositional task sequences.",
       "summary_zh": "标准的长时程语言条件操作基准，包含组合式任务序列。",
-      "artifacts": ["paper", "benchmark", "public-code"],
+      "artifacts": [
+        "paper",
+        "benchmark",
+        "public-code"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/2112.03227"},
-        {"label": "code", "url": "https://github.com/mees/calvin"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2112.03227"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/mees/calvin"
+        }
       ]
     },
     {
@@ -417,33 +441,55 @@
     },
     {
       "id": "openvla-oft",
-      "title": "OpenVLA-OFT: Fine-Tuning Vision-Language-Action Models for Speed and Success",
+      "title": "OpenVLA-OFT: Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success",
       "year": 2025,
       "kind": "method",
       "track": "safety-efficiency",
       "level": "build",
       "summary_en": "A practical OpenVLA adaptation recipe that foregrounds inference speed and task success together.",
       "summary_zh": "实用的 OpenVLA 适配方案，同时把推理速度与任务成功表现纳入设计。",
-      "artifacts": ["paper", "project", "public-code"],
+      "artifacts": [
+        "paper",
+        "project",
+        "public-code"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/2502.19645"},
-        {"label": "project", "url": "https://openvla-oft.github.io/"},
-        {"label": "code", "url": "https://github.com/moojink/openvla-oft"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2502.19645"
+        },
+        {
+          "label": "project",
+          "url": "https://openvla-oft.github.io/"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/moojink/openvla-oft"
+        }
       ]
     },
     {
       "id": "safevla",
-      "title": "SafeVLA: Safety Alignment of Vision-Language-Action Models via Safe Reinforcement Learning",
+      "title": "SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning",
       "year": 2025,
       "kind": "method",
       "track": "safety-efficiency",
       "level": "deepen",
       "summary_en": "Makes safety constraints an explicit VLA post-training objective and supplies a concrete evaluation target.",
       "summary_zh": "把安全约束显式纳入 VLA 后训练目标，并给出可具体讨论的评测对象。",
-      "artifacts": ["paper", "project"],
+      "artifacts": [
+        "paper",
+        "project"
+      ],
       "links": [
-        {"label": "paper", "url": "https://arxiv.org/abs/2503.03480"},
-        {"label": "project", "url": "https://sites.google.com/view/pku-safevla"}
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2503.03480"
+        },
+        {
+          "label": "project",
+          "url": "https://sites.google.com/view/pku-safevla"
+        }
       ]
     },
     {
@@ -460,6 +506,267 @@
         {"label": "paper", "url": "https://arxiv.org/abs/2607.01804"},
         {"label": "project", "url": "https://zju-omniai.github.io/vla-corrector/"},
         {"label": "code", "url": "https://github.com/ZJU-OmniAI/vla-corrector"}
+      ]
+    },
+    {
+      "id": "smolvla",
+      "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+      "year": 2025,
+      "kind": "model",
+      "track": "foundations",
+      "level": "build",
+      "summary_en": "A compact VLA with asynchronous inference; useful for studying the latency and compute costs of an accessible LeRobot baseline.",
+      "summary_zh": "采用异步推理的紧凑 VLA，适合通过 LeRobot 基线研究延迟与计算成本。",
+      "artifacts": [
+        "paper",
+        "public-code",
+        "weights",
+        "docs"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2506.01844"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/huggingface/lerobot"
+        },
+        {
+          "label": "weights",
+          "url": "https://huggingface.co/lerobot/smolvla_base"
+        },
+        {
+          "label": "docs",
+          "url": "https://huggingface.co/docs/lerobot/en/smolvla"
+        }
+      ]
+    },
+    {
+      "id": "lingbot-vla-2",
+      "title": "LingBot-VLA 2.0: From Foundation to Application: Improving VLA Models in Practice",
+      "year": 2026,
+      "kind": "model",
+      "track": "foundations",
+      "level": "build",
+      "summary_en": "Open code and checkpoints for cross-embodiment policies with a unified action space and predictive visual supervision; inspect each robot configuration before adaptation.",
+      "summary_zh": "提供跨本体策略的代码与权重，结合统一动作空间和预测式视觉监督；适配前应核对对应机器人的配置。",
+      "artifacts": [
+        "paper",
+        "public-code",
+        "weights"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2607.06403"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/Robbyant/lingbot-vla-v2"
+        },
+        {
+          "label": "weights",
+          "url": "https://huggingface.co/robbyant/lingbot-vla-v2-6b"
+        }
+      ]
+    },
+    {
+      "id": "rdt-1b",
+      "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+      "year": 2024,
+      "kind": "model",
+      "track": "foundations",
+      "level": "build",
+      "summary_en": "A bimanual diffusion baseline that makes heterogeneous robot action representations explicit, complementing token-based VLA policies.",
+      "summary_zh": "明确处理异构机器人动作表示的双臂扩散基线，可与基于 token 的 VLA 策略对照。",
+      "artifacts": [
+        "paper",
+        "project"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2410.07864"
+        },
+        {
+          "label": "project",
+          "url": "https://rdt-robotics.github.io/rdt-robotics/"
+        }
+      ]
+    },
+    {
+      "id": "pi07",
+      "title": "π0.7: a Steerable Model with Emergent Capabilities",
+      "year": 2026,
+      "kind": "model",
+      "track": "foundations",
+      "level": "deepen",
+      "summary_en": "Studies compositional task generalization through multimodal prompting and diverse training data; the linked technical report is not an open-checkpoint release.",
+      "summary_zh": "通过多模态提示和多样化训练数据研究任务组合泛化；这里收录技术报告，不将其标注为开放权重。",
+      "artifacts": [
+        "paper",
+        "project"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://www.pi.website/download/pi07.pdf"
+        },
+        {
+          "label": "project",
+          "url": "https://www.pi.website/blog/pi07"
+        }
+      ]
+    },
+    {
+      "id": "pi-star06",
+      "title": "π*0.6: a VLA That Learns From Experience",
+      "year": 2025,
+      "kind": "method",
+      "track": "safety-efficiency",
+      "level": "deepen",
+      "summary_en": "RECAP connects demonstrations, autonomous experience, and expert corrections; useful for comparing task success with successful completions per hour.",
+      "summary_zh": "RECAP 联合示范、自主执行经验与专家纠正，适合比较任务成功率和每小时成功完成次数。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2511.14759"
+        }
+      ]
+    },
+    {
+      "id": "robotwin2",
+      "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+      "year": 2025,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "A dual-arm simulation benchmark and data generator with controlled domain randomization; compare clean and randomized settings separately.",
+      "summary_zh": "带受控域随机化的双臂仿真基准与数据生成器，适合分别比较标准环境和随机化环境。",
+      "artifacts": [
+        "paper",
+        "benchmark",
+        "project",
+        "public-code"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2506.18088"
+        },
+        {
+          "label": "project",
+          "url": "https://robotwin-platform.github.io/"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/RoboTwin-Platform/RoboTwin"
+        }
+      ]
+    },
+    {
+      "id": "libero-plus",
+      "title": "LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models",
+      "year": 2026,
+      "kind": "benchmark",
+      "track": "evaluation",
+      "level": "build",
+      "summary_en": "The CVPR 2026 benchmark varies camera, language, lighting, and other conditions to expose robustness gaps hidden by standard LIBERO scores.",
+      "summary_zh": "CVPR 2026 基准通过相机、语言、光照等条件变化，揭示标准 LIBERO 分数掩盖的鲁棒性缺口。",
+      "artifacts": [
+        "paper",
+        "benchmark",
+        "public-code"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.pdf"
+        },
+        {
+          "label": "code",
+          "url": "https://github.com/sylvestf/LIBERO-plus"
+        }
+      ]
+    },
+    {
+      "id": "tfgca",
+      "title": "Time-Frequency Geometric Cross-Attention for Chunked Vision-Language-Action Models",
+      "year": 2026,
+      "kind": "method",
+      "track": "architectures",
+      "level": "deepen",
+      "summary_en": "A September 2026 preprint on wavelet and geometric attention for action chunks; useful for examining temporal structure and perturbation robustness.",
+      "summary_zh": "2026 年 9 月预印本，研究动作块的小波与几何注意力，适合分析时序结构和扰动鲁棒性。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2609.09925"
+        }
+      ]
+    },
+    {
+      "id": "minerva",
+      "title": "MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO?",
+      "year": 2026,
+      "kind": "paper",
+      "track": "safety-efficiency",
+      "level": "deepen",
+      "summary_en": "A September 2026 preprint probing the capacity needed for LIBERO; its compact visuomotor policies help distinguish benchmark fit from language-conditioned generalization.",
+      "summary_zh": "2026 年 9 月预印本，探查 LIBERO 所需的模型容量；紧凑视觉运动策略有助于区分基准拟合与语言条件泛化。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2609.03715"
+        }
+      ]
+    },
+    {
+      "id": "in-context-vla",
+      "title": "In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use",
+      "year": 2026,
+      "kind": "method",
+      "track": "architectures",
+      "level": "deepen",
+      "summary_en": "An August 2026 preprint contrasting action-only supervision on grounded context with free-form reasoning; useful for analyzing perception-tool and control interfaces.",
+      "summary_zh": "2026 年 8 月预印本，对比基于感知上下文的动作监督与自由文本推理，适合研究感知工具与控制的接口。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2608.05738"
+        }
+      ]
+    },
+    {
+      "id": "human-to-robot",
+      "title": "Emergence of Human to Robot Transfer in Vision-Language-Action Models",
+      "year": 2025,
+      "kind": "paper",
+      "track": "data",
+      "level": "deepen",
+      "summary_en": "Examines how human-video supervision interacts with robot data at scale; use it to reason about transfer evidence rather than assuming human footage substitutes for robot demonstrations.",
+      "summary_zh": "研究人类视频监督如何与规模化机器人数据结合，用于理解迁移证据，避免直接假定人类视频可以替代机器人示范。",
+      "artifacts": [
+        "paper"
+      ],
+      "links": [
+        {
+          "label": "paper",
+          "url": "https://arxiv.org/abs/2512.22414"
+        }
       ]
     }
   ]

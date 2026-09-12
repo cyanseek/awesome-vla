@@ -7,7 +7,7 @@
 
 **面向视觉-语言-动作模型、数据集、基准与开放工具的决策优先双语指南。** 它帮助你判断先读什么、复现什么、构建什么，而不只是继续翻阅一条很长的论文时间线。
 
-[English](README.md) · [搜索目录](https://cyanseek.github.io/awesome-vla/) · [浏览全部 26 项](CATALOG.zh-CN.md) · [使用 JSON 数据](data/catalog.json)
+[English](README.md) · [搜索目录](https://cyanseek.github.io/awesome-vla/) · [浏览全部 37 项](CATALOG.zh-CN.md) · [使用 JSON 数据](data/catalog.json)
 
 ## 为什么做这份指南
 
@@ -32,6 +32,17 @@
 | 研究失败与约束 | [SafeVLA](https://arxiv.org/abs/2503.03480) | OpenVLA-OFT → VLA-Corrector |
 
 如果你刚接触机器人学习，建议按表中顺序阅读，并始终区分训练主张、仿真结果和真实机器人结果。
+
+## 继续阅读近期研究
+
+| 问题 | 阅读路线 |
+|---|---|
+| 怎样选择开放基线？ | 用 [SmolVLA](https://arxiv.org/abs/2506.01844) 研究紧凑策略，用 [LingBot-VLA 2.0](https://arxiv.org/abs/2607.06403) 研究跨本体适配。 |
+| 基准高分能否经受环境变化？ | [RoboTwin 2.0](https://arxiv.org/abs/2506.18088) → [LIBERO-Plus](https://github.com/sylvestf/LIBERO-plus) → [MINERVA](https://arxiv.org/abs/2609.03715)。 |
+| 怎样从示范以外的经验学习？ | [π*0.6 / RECAP](https://arxiv.org/abs/2511.14759) → [人类到机器人迁移](https://arxiv.org/abs/2512.22414) → [π0.7](https://www.pi.website/blog/pi07)。 |
+| 动作块设计有哪些变化？ | [FAST](https://arxiv.org/abs/2501.09747) → [TFGCA](https://arxiv.org/abs/2609.09925)，对照推理时序、动作时域和扰动设置。 |
+
+MINERVA 与 TFGCA 是 2026 年 9 月预印本，收录提供阅读线索，不表示已经独立复现。π0.7 收录为技术报告，不添加代码或权重标签。
 
 ## 探索目录
 
@@ -76,7 +87,7 @@
 | `动手` | 有支持实际检查或实现的公开产物。 |
 | `代码`、`权重`、`数据`、`基准`、`文档` | 存在对应公开定位链接；可获得不代表正确、可复现或许可证兼容。 |
 
-本目录最近一次核对日期是 **2026-08-30**。链接可访问只说明资源能够定位，不能验证论文结论。
+本目录最近一次核对日期是 **2026-09-12**。链接可访问只说明资源能够定位，不能验证论文结论。
 
 ## 参与贡献
 
