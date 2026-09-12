@@ -3,6 +3,10 @@
 const copy = {
   en: {
     repository: "Repository",
+    resourceNotes: "Resource notes",
+    resourceIndex: "All resource notes",
+    updates: "Catalog updates",
+    subscribe: "Subscribe via Atom",
     eyebrow: "A decision-first field guide",
     headline: "Find the VLA resource you need next.",
     lede: "Search a compact bilingual catalog by research track, learning stage, resource type, and public artifact.",
@@ -37,6 +41,10 @@ const copy = {
   },
   zh: {
     repository: "代码仓库",
+    resourceNotes: "资源阅读卡",
+    resourceIndex: "全部资源阅读卡",
+    updates: "目录更新",
+    subscribe: "通过 Atom 订阅",
     eyebrow: "决策优先的领域指南",
     headline: "找到下一项真正需要的 VLA 资源。",
     lede: "按研究方向、学习阶段、资源类型和公开产物检索紧凑的双语目录。",
@@ -188,6 +196,10 @@ function createCard(item) {
   const links = document.createElement("div");
   links.className = "link-list";
   item.links.forEach((link) => links.append(externalLink(link.url, labels.link[language][link.label])));
+  const notes = document.createElement("a");
+  notes.href = `resources/${item.id}.html`;
+  notes.textContent = copy[language].resourceNotes;
+  links.append(notes);
   article.append(meta, title, trackName, summary, artifacts, links);
   return article;
 }

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "date": "2026-09-12",
+      "title_en": "11 additions and primary-source corrections",
+      "title_zh": "新增 11 项资源并核对一手来源",
+      "summary_en": "Added 11 reading and evaluation resources, bringing the catalog to 37 entries. Corrected titles, locators, or document years. Recent preprints and reports remain reading leads, without claims of independent reproduction.",
+      "summary_zh": "新增 11 项阅读与评测资源，目录现有 37 项；同时校正标题、定位链接或文献年份。近期预印本和报告作为阅读线索收录，不表示已独立复现。",
+      "added": [
+        "smolvla",
+        "lingbot-vla-2",
+        "rdt-1b",
+        "pi07",
+        "pi-star06",
+        "robotwin2",
+        "libero-plus",
+        "tfgca",
+        "minerva",
+        "in-context-vla",
+        "human-to-robot"
+      ],
+      "corrected": [
+        "simpler-env",
+        "calvin",
+        "openvla-oft",
+        "safevla"
+      ]
+    }
+  ]
+}

@@ -180,3 +180,6 @@ footer { padding: 2rem clamp(1.25rem, 5vw, 3rem) 4rem; border-top: 1px solid var
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.catalog-paths { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0 0; }
+.catalog-paths a { padding: 0.55rem 0.85rem; border: 1px solid currentColor; border-radius: 0.5rem; font-size: 0.85rem; }
