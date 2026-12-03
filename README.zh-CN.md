@@ -111,6 +111,7 @@ python -m unittest discover -s tests -v
 - [Awesome Embodied VLA / VA / VLN](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) — 覆盖较广且经常更新的具身策略时间线。
 - [Awesome VLA & WAM](https://github.com/DravenALG/awesome-vla-wam) — 在同一目录中覆盖 VLA 与世界动作模型。
 - [Awesome World Models](https://github.com/cyanseek/awesome-world-models) — 面向学习环境动力学的配套决策指南。
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — 补充机器人领域的 VLA 模型、仿真环境、数据集与评测基准。
 
 ## 许可证
 

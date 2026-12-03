@@ -111,6 +111,7 @@ Please add primary links, a specific reason for inclusion, and matching English/
 - [Awesome Embodied VLA / VA / VLN](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) — a broad, frequently updated embodied-policy timeline.
 - [Awesome VLA & WAM](https://github.com/DravenALG/awesome-vla-wam) — VLA and world-action-model coverage in one directory.
 - [Awesome World Models](https://github.com/cyanseek/awesome-world-models) — the companion decision guide for learned environment dynamics.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — adjacent robotics resources for VLA models, simulation environments, datasets, and benchmarks.
 
 ## License
 
